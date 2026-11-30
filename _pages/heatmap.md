@@ -23,12 +23,12 @@ All my outdoor rides, visualized. Updated automatically every week.
 <!-- STATS:START -->
 ## Ride Statistics
 
-- Total rides: **231**
-- Total distance: **5982.4 mi**
-- Total elevation gain: **331900 ft**
-- Total elapsed time: **476.8 h**
-- GPS points plotted: **1,541,829**
-- Last updated: **November 23rd, 2026**
+- Total rides: **232**
+- Total distance: **6018.1 mi**
+- Total elevation gain: **334731 ft**
+- Total elapsed time: **479.5 h**
+- GPS points plotted: **1,550,285**
+- Last updated: **November 30th, 2026**
 <!-- STATS:END -->
 
 <p style="font-size: 0.8em; color: #888; margin-top: 8px;">
