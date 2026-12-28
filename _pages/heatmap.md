@@ -28,7 +28,7 @@ All my outdoor rides, visualized. Updated automatically every week.
 - Total elevation gain: **334892 ft**
 - Total elapsed time: **481.1 h**
 - GPS points plotted: **1,555,631**
-- Last updated: **December 21st, 2026**
+- Last updated: **December 28th, 2026**
 <!-- STATS:END -->
 
 <p style="font-size: 0.8em; color: #888; margin-top: 8px;">
